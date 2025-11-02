@@ -1,0 +1,160 @@
+/* === SECTION À PROPOS === */
+.apropos {
+  padding: 4rem 2rem;
+  background-color: #fffaf5;
+  color: #333;
+}
+
+.apropos-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.apropos-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.apropos-text h2 {
+  font-size: 2.2rem;
+  color: #b5651d;
+  margin-bottom: 1rem;
+}
+
+.apropos-text p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+.apropos-image {
+  flex: 1;
+  min-width: 350px;
+}
+
+.apropos-image img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* === NOS VALEURS === */
+.valeurs {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.valeurs h3 {
+  font-size: 2rem;
+  color: #b5651d;
+  margin-bottom: 2rem;
+}
+
+.valeurs-grid {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.valeur-card {
+  flex: 1 1 250px;
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.valeur-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.valeur-card .icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #b5651d;
+}
+
+.valeur-card h4 {
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+  color: #b5651d;
+}
+
+.valeur-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #555;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .apropos-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .apropos-image img {
+    max-width: 350px;
+  }
+
+  .valeurs-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+}
+
+.valeur {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  max-width: 300px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.valeur:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+.valeur h4 {
+  color: #b5651d;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.valeur p {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .apropos-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .apropos-image img {
+    max-width: 350px;
+  }
+
+  .valeurs-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+}
